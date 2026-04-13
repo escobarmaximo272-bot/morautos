@@ -1,0 +1,2168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<title>MorAuto | Usados Seleccionados — Resistencia, Chaco</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #c00000;
+  --primary-dark: #8b0000;
+  --primary-light: #e53535;
+  --primary-ultra-light: #ffeaea;
+  --accent: #f59e0b;
+  --dark: #1a1a22;
+  --dark-2: #26263a;
+  --white: #ffffff;
+  --gray-light: #f5f7fc;
+  --gray-mid: #e2e8f4;
+  --text: #1e2a3a;
+  --text-muted: #64748b;
+  --red: #dc2626;
+  --green: #16a34a;
+  --orange: #ea580c;
+  --shadow-sm: 0 1px 6px rgba(192,0,0,0.07);
+  --shadow-card: 0 2px 16px rgba(192,0,0,0.10);
+  --shadow-hover: 0 16px 40px rgba(192,0,0,0.18);
+  --radius: 14px;
+  --radius-sm: 8px;
+  --transition: all 0.24s ease;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+h1,h2,h3,h4,h5,h6 { font-family: 'Montserrat', sans-serif; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* ── TOPBAR ── */
+.topbar {
+  background: var(--dark);
+  color: rgba(255,255,255,0.75);
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+  padding: 7px 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.topbar a { color: rgba(255,255,255,0.75); transition: color 0.2s; }
+.topbar a:hover { color: var(--white); }
+.topbar .topbar-right { display: flex; align-items: center; gap: 20px; }
+.topbar .topbar-item { display: flex; align-items: center; gap: 5px; }
+
+/* ── NAVBAR ── */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: var(--white);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.07);
+  padding: 0 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 66px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.navbar-logo-img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 1px 4px rgba(0,0,0,0.5));
+}
+
+.navbar-logo-side {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-left: 2.5px solid var(--primary);
+  padding-left: 10px;
+}
+
+.navbar-logo-tagline {
+  color: var(--text-muted);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 9px;
+  text-transform: uppercase;
+  line-height: 1.4;
+  letter-spacing: 0.6px;
+}
+
+.navbar-social-icons {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.nav-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  flex-shrink: 0;
+}
+
+.nav-social:hover { transform: scale(1.18); opacity: 0.88; }
+
+.nav-social.ig {
+  background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.nav-social.fb {
+  background: #1877f2;
+}
+
+.nav-social svg { width: 13px; height: 13px; fill: white; display: block; }
+
+.navbar-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.navbar-links a {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--text);
+  transition: var(--transition);
+  letter-spacing: 0.5px;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar-links a:hover {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.navbar-cta {
+  background: var(--primary);
+  color: var(--white) !important;
+  padding: 9px 20px;
+  border-radius: 30px;
+  border-bottom: none !important;
+  font-size: 11.5px !important;
+  transition: background 0.2s !important;
+}
+
+.navbar-cta:hover {
+  background: var(--primary-dark) !important;
+  color: var(--white) !important;
+  border-bottom: none !important;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.hamburger span {
+  width: 24px;
+  height: 2.5px;
+  background: var(--dark);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+
+/* ── HERO CAROUSEL ── */
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: 440px;
+}
+
+.carousel-slides {
+  display: flex;
+  width: 500%;
+  height: 100%;
+  animation: slideCarousel 27s ease-in-out infinite;
+}
+
+.carousel-slide {
+  width: 20%;
+  height: 100%;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(13,21,32,0.55) 0%, transparent 60%);
+  display: flex;
+  align-items: center;
+  padding-left: 56px;
+}
+
+.carousel-text h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 38px;
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  margin-bottom: 10px;
+}
+
+.carousel-text p {
+  font-size: 15px;
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.3);
+}
+
+@keyframes slideCarousel {
+  0%,17%  { transform: translateX(0); }
+  20%,37% { transform: translateX(-20%); }
+  40%,57% { transform: translateX(-40%); }
+  60%,77% { transform: translateX(-60%); }
+  80%,97% { transform: translateX(-80%); }
+  100%    { transform: translateX(0); }
+}
+
+/* ── SECTION HEADER ── */
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 56px 44px 30px;
+}
+
+.section-header-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--primary-ultra-light);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.section-header-icon svg { width: 22px; height: 22px; }
+
+.section-header-text h2 {
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--dark);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.section-header-text .underline {
+  width: 40px;
+  height: 3.5px;
+  background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+  border-radius: 2px;
+  margin-top: 8px;
+}
+
+.section-header-text .sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+/* ── VEHICLE GRID ── */
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+  gap: 22px;
+  padding: 12px 44px 56px;
+}
+
+/* ── VEHICLE CARD ── */
+.vehicle-card {
+  background: var(--white);
+  border: 1px solid var(--gray-mid);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-card);
+}
+
+.vehicle-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(17,85,168,0.2);
+}
+
+.vehicle-card-img-wrap {
+  position: relative;
+  height: 205px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #dde6f5 0%, #c5d3ea 100%);
+  flex-shrink: 0;
+}
+
+.vehicle-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.vehicle-card:hover .vehicle-card-img { transform: scale(1.07); }
+
+.img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+}
+
+.img-placeholder svg { width: 64px; height: 64px; opacity: 0.2; fill: white; }
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.badge-exclusivo {
+  background: var(--primary);
+  color: var(--white);
+  box-shadow: 0 2px 8px rgba(192,0,0,0.35);
+}
+
+.badge-lancha {
+  background: #0891b2;
+  color: var(--white);
+  box-shadow: 0 2px 8px rgba(192,0,0,0.35);
+}
+
+.badge-real {
+  background: #16a34a;
+  color: var(--white);
+  box-shadow: 0 2px 8px rgba(22,163,74,0.40);
+}
+
+.vehicle-card-body {
+  padding: 16px 18px 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.vehicle-card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--dark);
+  text-transform: uppercase;
+  line-height: 1.45;
+  margin-bottom: 6px;
+}
+
+.vehicle-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.meta-tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--gray-light);
+  padding: 3px 8px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.vehicle-card-price-wrap {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--gray-mid);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.vehicle-card-price {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+  line-height: 1;
+}
+
+.old-price-row {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-decoration: line-through;
+  margin-bottom: 2px;
+}
+
+.discount-badge {
+  background: var(--red);
+  color: var(--white);
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+.vehicle-card-location {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+/* ── BTN SHOW MORE ── */
+.btn-show-more {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 60px;
+  padding: 12px 44px;
+  background: transparent;
+  color: var(--primary);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  border: 2px solid var(--primary);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition);
+  letter-spacing: 0.8px;
+}
+
+.btn-show-more:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+/* ── BANNER ── */
+.banner-taller {
+  width: 100%;
+  padding: 0 44px;
+  margin-bottom: 40px;
+}
+
+.banner-taller img {
+  width: 100%;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* ── DIVIDER ── */
+.section-divider {
+  height: 1px;
+  background: var(--gray-mid);
+  margin: 0 44px;
+}
+
+/* ── PRÓXIMOS INGRESOS ── */
+.proximos-section {
+  background: var(--gray-light);
+  padding: 0 44px 64px;
+}
+
+.proximos-section .section-header { padding: 52px 0 28px; }
+
+.proximos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+/* ── PRÓXIMO CARD ── */
+.proximo-card {
+  background: var(--white);
+  border: 1px solid var(--gray-mid);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.proximo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+  border-color: rgba(17,85,168,0.15);
+}
+
+.proximo-card-img-wrap {
+  position: relative;
+  height: 170px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #dde6f5 0%, #c5d3ea 100%);
+  flex-shrink: 0;
+}
+
+.proximo-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.proximo-card:hover .proximo-card-img { transform: scale(1.06); }
+
+/* ── LOGO DISPLAY (Próximos Ingresos) ── */
+.logo-display-area {
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #20202a 0%, #13131c 100%);
+  flex-shrink: 0;
+  border-radius: var(--radius) var(--radius) 0 0;
+  overflow: hidden;
+  position: relative;
+}
+.logo-display-area::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(192,0,0,0.10) 0%, transparent 70%);
+  pointer-events: none;
+}
+.brand-logo-xl {
+  max-width: 72%;
+  max-height: 130px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1) drop-shadow(0 2px 12px rgba(255,255,255,0.12));
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+.proximo-card:hover .brand-logo-xl {
+  transform: scale(1.10);
+  filter: brightness(0) invert(1) drop-shadow(0 2px 18px rgba(192,0,0,0.45));
+}
+
+.proximo-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--orange);
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(234,88,12,0.35);
+}
+
+.proximo-card-body {
+  padding: 16px 18px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.proximo-card .brand-logo {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  margin-bottom: 2px;
+}
+
+.proximo-card .model-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--dark);
+  text-transform: uppercase;
+  line-height: 1.4;
+  min-height: 32px;
+}
+
+.proximo-card .price {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+  margin-top: 2px;
+}
+
+.proximo-card .year-km {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.btn-interesa {
+  display: inline-block;
+  padding: 9px 26px;
+  background: var(--primary);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  border: 2px solid var(--primary);
+  cursor: pointer;
+  transition: var(--transition);
+  letter-spacing: 0.8px;
+  margin-top: 8px;
+}
+
+.btn-interesa:hover {
+  background: transparent;
+  color: var(--primary);
+}
+
+.precios-note {
+  text-align: center;
+  font-style: italic;
+  font-size: 12.5px;
+  color: var(--text-muted);
+  padding: 32px 44px 0;
+}
+
+/* ── MAP ── */
+.map-info-section {
+  display: flex;
+  width: 100%;
+  min-height: 420px;
+}
+
+.map-container { flex: 1; min-height: 420px; }
+.map-container iframe { width: 100%; height: 100%; border: 0; }
+
+.info-panel {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-locations {
+  background: var(--white);
+  padding: 32px 28px;
+  flex: 1;
+  border-left: 1px solid var(--gray-mid);
+}
+
+.info-locations h3 {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--primary);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  letter-spacing: 0.4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.location-item {
+  margin-bottom: 16px;
+  padding-left: 12px;
+  border-left: 3px solid var(--primary-ultra-light);
+}
+
+.location-item .address {
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--dark);
+}
+
+.location-item .city {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.info-hours {
+  background: var(--primary);
+  color: var(--white);
+  padding: 26px 28px;
+}
+
+.info-hours h3 {
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  letter-spacing: 0.4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-hours p {
+  font-size: 13.5px;
+  margin-bottom: 6px;
+  opacity: 0.92;
+}
+
+.info-hours strong { font-weight: 700; }
+
+/* ── FOOTER ── */
+.footer {
+  background: var(--dark-2);
+  color: var(--white);
+  padding: 40px 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-col h5 {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.5;
+}
+
+.footer-col .social-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.footer-col .social-links img {
+  height: 28px;
+  filter: brightness(0) invert(1);
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.footer-col .social-links img:hover { opacity: 1; }
+
+.footer-logo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+  color: var(--white);
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.footer-logo .sub {
+  display: block;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  border: 1px solid rgba(255,255,255,0.25);
+  padding: 3px 10px;
+  margin-top: 6px;
+  opacity: 0.7;
+}
+
+.footer-copy {
+  width: 100%;
+  text-align: center;
+  font-size: 11px;
+  color: rgba(255,255,255,0.3);
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  font-weight: 400;
+}
+
+/* ── WHATSAPP FAB ── */
+.whatsapp-fab {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+  z-index: 9999;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whatsapp-fab:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 28px rgba(37,211,102,0.6);
+}
+
+.whatsapp-fab svg { width: 28px; height: 28px; fill: var(--white); }
+
+/* ── MOBILE MENU ── */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: var(--white);
+  z-index: 10000;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+}
+
+.mobile-menu.active { display: flex; }
+
+.mobile-menu a {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  text-transform: uppercase;
+  color: var(--dark);
+  transition: color 0.2s;
+}
+
+.mobile-menu a:hover { color: var(--primary); }
+
+.mobile-menu .close-btn {
+  position: absolute;
+  top: 18px; right: 18px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: var(--dark);
+  line-height: 1;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .info-panel { width: 300px; }
+  .topbar { padding: 7px 24px; }
+}
+
+@media (max-width: 768px) {
+  .topbar { display: none; }
+  .navbar { padding: 0 18px; }
+  .navbar-links { display: none; }
+  .hamburger { display: flex; }
+  .hero-carousel { height: 280px; }
+  .carousel-text h1 { font-size: 24px; }
+  .carousel-text p { font-size: 13px; }
+  .carousel-overlay { padding-left: 24px; }
+  .section-header { padding: 36px 18px 20px; }
+  .section-header-text h2 { font-size: 16px; }
+  .vehicle-grid { padding: 12px 18px 40px; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .proximos-section { padding: 0 18px 48px; }
+  .proximos-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+  .map-info-section { flex-direction: column; }
+  .map-container { min-height: 280px; }
+  .info-panel { width: 100%; }
+  .banner-taller { padding: 0 18px; }
+  .precios-note { padding: 24px 18px 0; }
+  .footer { padding: 28px 18px; flex-direction: column; text-align: center; }
+  .section-divider { margin: 0 18px; }
+  .btn-show-more { margin-bottom: 44px; }
+}
+
+@media (max-width: 480px) {
+  .hero-carousel { height: 210px; }
+  .vehicle-grid { grid-template-columns: 1fr; }
+  .proximos-grid { grid-template-columns: 1fr; }
+  .vehicle-card-img-wrap { height: 220px; }
+}
+
+/* ── DARK THEME ── */
+body { background: #0a0a0a; color: #e2e8f0; }
+
+.navbar {
+  background: #100808;
+  box-shadow: 0 2px 24px rgba(0,0,0,0.6);
+}
+.navbar-links a { color: rgba(255,255,255,0.82); }
+.navbar-links a:hover { color: var(--white); border-bottom-color: var(--primary-light); }
+.hamburger span { background: rgba(255,255,255,0.85); }
+
+.mobile-menu { background: #100808; }
+.mobile-menu a { color: #e2e8f0; }
+.mobile-menu .close-btn { color: #e2e8f0; }
+
+.section-header-icon { background: #2c2c3e; }
+.section-header-text h2 { color: #e2e8f0; }
+.section-header-text .sub { color: #9090a8; }
+.section-divider { background: #2c2c3e; }
+
+/* Carousel SVG backgrounds */
+.carousel-bg { position: absolute; inset: 0; overflow: hidden; }
+.carousel-bg svg { width: 100%; height: 100%; display: block; }
+
+.vehicle-card {
+  background: #1c1c28;
+  border-color: #2c2c3e;
+}
+.vehicle-card:hover { border-color: rgba(192,0,0,0.45); }
+.vehicle-card-img-wrap { background: linear-gradient(135deg, #20202a 0%, #13131c 100%); }
+.vehicle-card-title { color: #e2e8f0; }
+.vehicle-card-price-wrap { border-top-color: #2c2c3e; }
+.meta-tag { background: #20202a; color: #9090a8; }
+.vehicle-card-location { color: #9090a8; }
+.old-price-row { color: #9090a8; }
+
+.btn-show-more {
+  color: var(--primary-light);
+  border-color: var(--primary-light);
+}
+.btn-show-more:hover { background: var(--primary-light); color: var(--white); }
+
+.proximos-section { background: #0a0505; }
+.proximo-card {
+  background: #1c1c28;
+  border-color: #2c2c3e;
+}
+.proximo-card:hover { border-color: rgba(192,0,0,0.35); }
+.proximo-card-img-wrap { background: linear-gradient(135deg, #20202a 0%, #13131c 100%); }
+.proximo-card .model-name { color: #e2e8f0; }
+.proximo-card .year-km { color: #9090a8; }
+.precios-note { color: #9090a8; }
+
+.map-info-section { background: #0a0a0a; }
+.info-locations {
+  background: #1c1c28;
+  border-left-color: #2c2c3e;
+}
+.info-locations h3 { color: var(--primary-light); }
+.location-item .address { color: #e2e8f0; }
+.location-item .city { color: #9090a8; }
+
+/* ── VEHICLE MODAL ── */
+.v-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.88);
+  z-index: 99999;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.v-modal.open { display: flex; }
+.v-modal-inner {
+  background: #181820;
+  border: 1px solid #2c2c3e;
+  border-radius: 18px;
+  max-width: 900px;
+  width: 100%;
+  max-height: 92vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  position: relative;
+  animation: vModalIn 0.22s ease;
+  overflow: hidden;
+}
+@keyframes vModalIn {
+  from { opacity:0; transform:scale(0.94) translateY(8px); }
+  to   { opacity:1; transform:scale(1) translateY(0); }
+}
+.v-modal-close {
+  position: absolute;
+  top: 12px; right: 12px;
+  background: rgba(0,0,0,0.5);
+  border: 1px solid #2c2c3e;
+  color: #e2e8f0;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: background 0.2s;
+  line-height: 1;
+}
+.v-modal-close:hover { background: #c00000; border-color: #c00000; }
+.v-modal-img-side {
+  position: relative;
+  min-height: 320px;
+  background: linear-gradient(135deg, #20202a, #13131c);
+  overflow: hidden;
+}
+.v-modal-img-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.v-modal-img-ph {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.v-modal-info-side {
+  padding: 32px 24px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+  max-height: 92vh;
+}
+.v-modal-badge {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #c00000;
+  color: white;
+  width: fit-content;
+}
+.v-modal-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: #e2e8f0;
+  text-transform: uppercase;
+  line-height: 1.35;
+  margin: 0;
+}
+.v-modal-meta { display: flex; gap: 7px; flex-wrap: wrap; }
+.v-modal-meta span {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #9090a8;
+  background: #20202a;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+.v-modal-price-block { display: flex; flex-direction: column; gap: 2px; }
+.v-modal-old-price { font-size: 13px; color: #9090a8; text-decoration: line-through; }
+.v-modal-price {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  color: #e53535;
+  letter-spacing: -0.5px;
+}
+.v-modal-specs {
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 14px;
+  background: #1c1c28;
+  border-radius: 10px;
+  border: 1px solid #2c2c3e;
+}
+.v-spec { display: flex; flex-direction: column; gap: 2px; }
+.v-spec-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: #c00000;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.v-spec-value { font-size: 12px; font-weight: 600; color: #e2e8f0; }
+.v-modal-location { font-size: 12px; color: #9090a8; margin-top: -4px; }
+.v-modal-gallery {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  display: flex;
+  gap: 4px;
+  padding: 6px 8px;
+  background: rgba(0,0,0,0.72);
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #c00000 #20202a;
+}
+.v-modal-gallery img {
+  width: 54px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border-color 0.18s;
+  flex-shrink: 0;
+  opacity: 0.75;
+}
+.v-modal-gallery img.gal-active,
+.v-modal-gallery img:hover { border-color: #c00000; opacity: 1; }
+.v-modal-wa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 20px;
+  background: #25D366;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.2s;
+  margin-top: auto;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 16px rgba(37,211,102,0.3);
+}
+.v-modal-wa:hover { background: #1da851; transform: translateY(-1px); }
+@media (max-width: 680px) {
+  .v-modal-inner { grid-template-columns: 1fr; }
+  .v-modal-img-side { min-height: 200px; }
+  .v-modal-info-side { padding: 20px; gap: 12px; max-height: none; }
+  .v-modal-price { font-size: 22px; }
+  .v-modal-title { font-size: 14px; }
+}
+</style>
+</head>
+<body>
+
+<!-- VEHICLE MODAL -->
+<div id="vehicleModal" class="v-modal" onclick="if(event.target===this)closeModal()">
+  <div class="v-modal-inner">
+    <button class="v-modal-close" onclick="closeModal()" title="Cerrar">&times;</button>
+    <div class="v-modal-img-side">
+      <img id="modalImg" src="" alt="" style="display:none">
+      <div id="modalImgPh" class="v-modal-img-ph" style="display:flex">
+        <svg viewBox="0 0 160 100" width="130" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 65 L30 35 L68 18 L132 18 L150 35 L155 65Z" fill="none" stroke="#c00000" stroke-width="2" opacity="0.35"/>
+          <circle cx="50" cy="68" r="14" fill="none" stroke="#c00000" stroke-width="2" opacity="0.35"/>
+          <circle cx="118" cy="68" r="14" fill="none" stroke="#c00000" stroke-width="2" opacity="0.35"/>
+          <path d="M68 24 L128 24 L140 44 L58 44Z" fill="#c00000" opacity="0.08"/>
+        </svg>
+      </div>
+      <div id="modalGallery" class="v-modal-gallery" style="display:none"></div>
+    </div>
+    <div class="v-modal-info-side">
+      <span id="modalBadge" class="v-modal-badge" style="display:none"></span>
+      <h2 id="modalTitle" class="v-modal-title"></h2>
+      <div id="modalMeta" class="v-modal-meta"></div>
+      <div class="v-modal-price-block">
+        <div id="modalOldPrice" class="v-modal-old-price" style="display:none"></div>
+        <div id="modalPrice" class="v-modal-price"></div>
+      </div>
+      <div id="modalSpecs" class="v-modal-specs" style="display:none"></div>
+      <div id="modalLocation" class="v-modal-location"></div>
+      <a id="modalWA" href="#" class="v-modal-wa" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Consultar por WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <span>📍 MorAuto — Usados Seleccionados · Resistencia, Chaco</span>
+  <div class="topbar-right">
+    <span class="topbar-item">🕐 Lun–Vie 8:30–12:30 y 17–20hs · Sáb con cita previa</span>
+    <a href="https://wa.me/5493624617009" class="topbar-item">📱 3624-617009</a>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="navbar-logo">
+    <a href="#" class="navbar-logo-link">
+      <img src="logo-morauto.png" alt="MorAuto" class="navbar-logo-img">
+    </a>
+    <div class="navbar-logo-side">
+      <span class="navbar-logo-tagline">USADOS<br>SELECCIONADOS</span>
+      <div class="navbar-social-icons">
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/morautousados/" class="nav-social ig" target="_blank" title="Instagram">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/morautoresistencia" class="nav-social fb" target="_blank" title="Facebook">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <ul class="navbar-links">
+    <li><a href="#">Inicio</a></li>
+    <li><a href="#oportunidades">Oportunidades</a></li>
+    <li><a href="#clientes">De Clientes</a></li>
+    <li><a href="#proximosIngresos">Próximos Ingresos</a></li>
+    <li><a href="https://wa.me/5493624617009" class="navbar-cta" target="_blank">💬 WhatsApp</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-btn" onclick="toggleMenu()">&times;</button>
+  <a href="#" onclick="toggleMenu()">Inicio</a>
+  <a href="#oportunidades" onclick="toggleMenu()">Oportunidades</a>
+  <a href="#clientes" onclick="toggleMenu()">De Clientes</a>
+  <a href="#proximosIngresos" onclick="toggleMenu()">Próximos Ingresos</a>
+  <a href="https://wa.me/5493624617009" target="_blank" onclick="toggleMenu()">💬 WhatsApp</a>
+  <div style="display:flex;gap:12px;justify-content:center;padding-top:8px;border-top:1px solid rgba(255,255,255,0.1);margin-top:4px;">
+    <a href="https://www.instagram.com/morautousados/" class="nav-social ig" target="_blank" title="Instagram" style="width:36px;height:36px;border-radius:10px;">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    </a>
+    <a href="https://www.facebook.com/morautoresistencia" class="nav-social fb" target="_blank" title="Facebook" style="width:36px;height:36px;border-radius:10px;">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- HERO CAROUSEL -->
+<section class="hero-carousel">
+  <div class="carousel-slides">
+
+    <!-- 0. Foto real MorAuto -->
+    <div class="carousel-slide">
+      <img src="foto-mor-auto.jpg" alt="MorAuto - Usados seleccionados" style="width:100%;height:100%;object-fit:cover;display:block;">
+      <div class="carousel-overlay" style="background:linear-gradient(to right,rgba(8,8,8,0.62) 0%,rgba(8,8,8,0.18) 65%,transparent 100%);">
+        <div class="carousel-text">
+          <h1>Los mejores<br>usados seleccionados</h1>
+          <p style="margin-bottom:6px;">📍 Resistencia, Chaco</p>
+          <p style="color:#f7c948;font-size:18px;letter-spacing:3px;text-shadow:0 1px 8px rgba(0,0,0,0.5);margin-bottom:8px;">★ ★ ★ ★ ★</p>
+          <p style="font-size:14px;opacity:0.9;">Precios reales, calidad garantizada</p>
+          <p style="font-size:13px;opacity:0.75;">Vehículos verificados y listos para transferir</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <div class="carousel-bg">
+        <svg width="100%" height="100%" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="s1b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#080808"/><stop offset="100%" stop-color="#1e0505"/></linearGradient>
+            <radialGradient id="s1g" cx="0.82" cy="0.55" r="0.55"><stop offset="0%" stop-color="#c00000" stop-opacity="0.28"/><stop offset="100%" stop-color="#c00000" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1200" height="440" fill="url(#s1b)"/>
+          <rect width="1200" height="440" fill="url(#s1g)"/>
+          <rect x="0" y="350" width="1200" height="1" fill="rgba(255,255,255,0.04)"/>
+          <line x1="1200" y1="200" x2="0" y2="440" stroke="rgba(192,0,0,0.06)" stroke-width="1"/>
+          <line x1="1200" y1="200" x2="0" y2="360" stroke="rgba(192,0,0,0.04)" stroke-width="1"/>
+          <line x1="1200" y1="200" x2="350" y2="440" stroke="rgba(192,0,0,0.03)" stroke-width="1"/>
+          <g transform="translate(690,302) scale(0.42)" fill="white" opacity="0.07">
+            <path d="M8,65 L22,32 L68,14 L170,14 L205,32 L238,42 L238,65Z"/>
+            <circle cx="55" cy="68" r="14"/><circle cx="188" cy="68" r="14"/>
+          </g>
+          <g transform="translate(820,272) scale(0.62)" fill="white" opacity="0.10">
+            <path d="M8,65 L22,32 L68,14 L170,14 L205,32 L238,42 L238,65Z"/>
+            <circle cx="55" cy="68" r="14"/><circle cx="188" cy="68" r="14"/>
+            <path d="M72,20 L165,20 L178,38 L60,38Z" fill="rgba(0,0,0,0.25)"/>
+          </g>
+          <g transform="translate(940,235) scale(0.90)" fill="white" opacity="0.15">
+            <path d="M8,65 L22,32 L68,14 L170,14 L205,32 L238,42 L238,65Z"/>
+            <circle cx="55" cy="68" r="14"/><circle cx="188" cy="68" r="14"/>
+            <path d="M72,20 L165,20 L178,38 L60,38Z" fill="rgba(0,0,0,0.25)"/>
+            <ellipse cx="236" cy="50" rx="12" ry="8" fill="#e53535" opacity="0.9"/>
+          </g>
+          <path d="M1178,283 L1200,268 L1200,298Z" fill="#c00000" opacity="0.35"/>
+          <circle cx="900" cy="80" r="1.5" fill="white" opacity="0.18"/>
+          <circle cx="1050" cy="55" r="1" fill="white" opacity="0.15"/>
+          <circle cx="1120" cy="100" r="2" fill="white" opacity="0.12"/>
+          <rect x="0" y="434" width="1200" height="6" fill="#c00000" opacity="0.45"/>
+        </svg>
+      </div>
+      <div class="carousel-overlay">
+        <div class="carousel-text">
+          <h1>Los mejores<br>usados seleccionados</h1>
+          <p>Resistencia, Chaco</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <div class="carousel-bg">
+        <svg width="100%" height="100%" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="s2b" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#0a0a0a"/><stop offset="100%" stop-color="#160404"/></linearGradient>
+            <radialGradient id="s2g" cx="0.75" cy="0.25" r="0.65"><stop offset="0%" stop-color="#c00000" stop-opacity="0.22"/><stop offset="100%" stop-color="#c00000" stop-opacity="0"/></radialGradient>
+            <radialGradient id="s2g2" cx="0.9" cy="0.8" r="0.35"><stop offset="0%" stop-color="#e53535" stop-opacity="0.15"/><stop offset="100%" stop-color="#e53535" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1200" height="440" fill="url(#s2b)"/>
+          <rect width="1200" height="440" fill="url(#s2g)"/>
+          <rect width="1200" height="440" fill="url(#s2g2)"/>
+          <line x1="600" y1="0" x2="600" y2="440" stroke="rgba(192,0,0,0.04)" stroke-width="1"/>
+          <line x1="800" y1="0" x2="800" y2="440" stroke="rgba(192,0,0,0.03)" stroke-width="1"/>
+          <line x1="0" y1="220" x2="1200" y2="220" stroke="rgba(192,0,0,0.03)" stroke-width="1"/>
+          <g transform="translate(680,175) scale(1.3)" fill="white" opacity="0.14">
+            <path d="M8,65 L22,32 L68,14 L170,14 L205,32 L238,42 L238,65Z"/>
+            <circle cx="55" cy="68" r="14"/><circle cx="188" cy="68" r="14"/>
+            <path d="M72,20 L165,20 L178,38 L60,38Z" fill="rgba(0,0,0,0.3)"/>
+            <ellipse cx="236" cy="50" rx="14" ry="9" fill="#e53535" opacity="0.8"/>
+          </g>
+          <path d="M1105,318 L1200,288 L1200,350Z" fill="#c00000" opacity="0.2"/>
+          <text x="900" y="120" font-family="sans-serif" font-size="13" fill="white" opacity="0.10">★ ★ ★ ★ ★</text>
+          <circle cx="1120" cy="100" r="22" fill="none" stroke="#c00000" stroke-width="1.5" opacity="0.3"/>
+          <polyline points="1110,100 1118,108 1132,92" stroke="white" stroke-width="2" fill="none" opacity="0.3"/>
+          <circle cx="700" cy="60" r="1.5" fill="white" opacity="0.15"/>
+          <circle cx="1100" cy="40" r="1" fill="white" opacity="0.18"/>
+          <circle cx="1150" cy="140" r="2" fill="#c00000" opacity="0.4"/>
+          <rect x="0" y="434" width="1200" height="6" fill="#c00000" opacity="0.45"/>
+        </svg>
+      </div>
+      <div class="carousel-overlay">
+        <div class="carousel-text">
+          <h1>Precios reales,<br>calidad garantizada</h1>
+          <p>Vehículos verificados y listos para transferir</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <div class="carousel-bg">
+        <svg width="100%" height="100%" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="s3b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0a0a0a"/><stop offset="50%" stop-color="#120404"/><stop offset="100%" stop-color="#0a0a0a"/></linearGradient>
+            <radialGradient id="s3g" cx="0.5" cy="0.5" r="0.7"><stop offset="0%" stop-color="#c00000" stop-opacity="0.18"/><stop offset="100%" stop-color="#c00000" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1200" height="440" fill="url(#s3b)"/>
+          <rect width="1200" height="440" fill="url(#s3g)"/>
+          <line x1="400" y1="0" x2="1200" y2="440" stroke="rgba(192,0,0,0.05)" stroke-width="1.5"/>
+          <line x1="500" y1="0" x2="1200" y2="350" stroke="rgba(192,0,0,0.04)" stroke-width="1"/>
+          <line x1="600" y1="0" x2="1200" y2="300" stroke="rgba(192,0,0,0.03)" stroke-width="1"/>
+          <g transform="translate(630,270) scale(0.75)" fill="white" opacity="0.09">
+            <path d="M8,65 L22,32 L68,14 L170,14 L205,32 L238,42 L238,65Z"/>
+            <circle cx="55" cy="68" r="14"/><circle cx="188" cy="68" r="14"/>
+          </g>
+          <g transform="translate(860,220) scale(1.05)" fill="white" opacity="0.14">
+            <path d="M8,70 L14,28 L58,16 L175,16 L198,32 L248,38 L248,70Z"/>
+            <circle cx="55" cy="73" r="16"/><circle cx="200" cy="73" r="16"/>
+            <path d="M58,22 L174,22 L174,44 L58,44Z" fill="rgba(0,0,0,0.25)"/>
+            <ellipse cx="247" cy="52" rx="12" ry="8" fill="#e53535" opacity="0.8"/>
+          </g>
+          <g transform="translate(820,200)" fill="white" opacity="0.06">
+            <circle cx="0" cy="-15" r="11"/>
+            <path d="M-13,0 Q-8,18 0,23 Q8,18 13,0 Q5,-4 0,-7 Q-5,-4 -13,0Z"/>
+          </g>
+          <rect x="600" y="308" width="600" height="1" fill="rgba(255,255,255,0.05)"/>
+          <circle cx="750" cy="70" r="1.5" fill="white" opacity="0.15"/>
+          <circle cx="1100" cy="80" r="1" fill="white" opacity="0.18"/>
+          <circle cx="980" cy="45" r="2" fill="#c00000" opacity="0.35"/>
+          <rect x="0" y="434" width="1200" height="6" fill="#c00000" opacity="0.45"/>
+        </svg>
+      </div>
+      <div class="carousel-overlay">
+        <div class="carousel-text">
+          <h1>Vehículos<br>de clientes</h1>
+          <p>Oportunidades únicas de particulares</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <div class="carousel-bg">
+        <svg width="100%" height="100%" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="s4b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0a0a0a"/><stop offset="55%" stop-color="#220000"/><stop offset="100%" stop-color="#0a0a0a"/></linearGradient>
+            <radialGradient id="s4g" cx="0.65" cy="0.5" r="0.7"><stop offset="0%" stop-color="#c00000" stop-opacity="0.45"/><stop offset="70%" stop-color="#c00000" stop-opacity="0.1"/><stop offset="100%" stop-color="#c00000" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1200" height="440" fill="url(#s4b)"/>
+          <rect width="1200" height="440" fill="url(#s4g)"/>
+          <circle cx="700" cy="220" r="285" fill="none" stroke="#c00000" stroke-width="0.8" opacity="0.08"/>
+          <circle cx="700" cy="220" r="205" fill="none" stroke="#c00000" stroke-width="0.8" opacity="0.10"/>
+          <circle cx="700" cy="220" r="125" fill="none" stroke="#c00000" stroke-width="1" opacity="0.13"/>
+          <g transform="translate(575,155) scale(1.65)" fill="white" opacity="0.18">
+            <path d="M8,65 L22,32 L68,14 L170,14 L205,32 L238,42 L238,65Z"/>
+            <circle cx="55" cy="68" r="14"/><circle cx="188" cy="68" r="14"/>
+            <path d="M72,20 L165,20 L178,38 L60,38Z" fill="rgba(0,0,0,0.3)"/>
+            <ellipse cx="236" cy="50" rx="15" ry="10" fill="#e53535" opacity="1"/>
+            <ellipse cx="10" cy="50" rx="10" ry="7" fill="#e53535" opacity="0.6"/>
+          </g>
+          <path d="M960,290 L1200,238 L1200,342Z" fill="#c00000" opacity="0.15"/>
+          <path d="M577,290 L380,262 L380,312Z" fill="#e53535" opacity="0.08"/>
+          <ellipse cx="750" cy="392" rx="285" ry="28" fill="#c00000" opacity="0.07"/>
+          <line x1="460" y1="357" x2="1200" y2="357" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+          <text x="700" y="422" font-family="Montserrat,sans-serif" font-size="11" font-weight="700" letter-spacing="8" fill="white" opacity="0.07" text-anchor="middle">MORAUTO · USADOS SELECCIONADOS</text>
+          <rect x="0" y="434" width="1200" height="6" fill="#c00000" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="carousel-overlay">
+        <div class="carousel-text">
+          <h1>Estás en<br>MorAuto</h1>
+          <p>Mejor, imposible</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPORTUNIDADES -->
+<section id="oportunidades">
+  <div class="section-header">
+    <div class="section-header-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#c00000" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    </div>
+    <div class="section-header-text">
+      <h2>Aprovechá estas Oportunidades</h2>
+      <div class="underline"></div>
+      <p class="sub">Vehículos propios en stock — precios exclusivos</p>
+    </div>
+  </div>
+  <div class="vehicle-grid">
+
+    <!-- 0. Ford Ranger XLT 2.0 Bi Turbo 4x4 AT 2023 — fotos reales -->
+    <a href="#" class="vehicle-card" data-gallery="imgs/ranger_exterior_trasero2.jpg|imgs/ranger_exterior_trasero1.jpg|imgs/ranger_interior_volante.jpg|imgs/ranger_interior_pantalla.jpg|imgs/ranger_interior_consola.jpg|imgs/ranger_badge_biturbo.jpg|imgs/ranger_interior_cambio.jpg">
+      <div class="vehicle-card-img-wrap">
+        <img class="vehicle-card-img" src="imgs/ranger_exterior_trasero2.jpg" alt="Ford Ranger XLT 2.0 Bi Turbo 4x4 AT 2023" loading="lazy">
+        <span class="badge badge-real">📸 Fotos Reales</span>
+        <div style="position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,0.55);color:#fff;font-size:10px;font-weight:700;border-radius:20px;padding:3px 9px;letter-spacing:0.5px;">7 fotos</div>
+      </div>
+      <div class="vehicle-card-body">
+        <div class="vehicle-card-title">Ford Ranger XLT 2.0 Bi Turbo 4x4 AT</div>
+        <div class="vehicle-card-meta">
+          <span class="meta-tag">📅 2023</span>
+          <span class="meta-tag">🔧 2.0 Bi Turbo</span>
+          <span class="meta-tag">⚙️ AT · 4x4</span>
+          <span class="meta-tag">🎨 Gris Plata</span>
+        </div>
+        <div class="vehicle-card-price-wrap">
+          <div class="vehicle-card-price">Consultar precio</div>
+          <div class="vehicle-card-location">📍 Resistencia</div>
+        </div>
+      </div>
+    </a>
+
+    <!-- 1. VW T-Cross Highline 1.4 TSI 2021 -->
+    <a href="#" class="vehicle-card" data-gallery="imgs/tcross_ext_frente1.jpg|imgs/tcross_ext_frente3.jpg|imgs/tcross_ext_frente4.jpg|imgs/tcross_ext_lateral1.jpg|imgs/tcross_ext_lateral2.jpg|imgs/tcross_ext_trasero1.jpg|imgs/tcross_ext_trasero2.jpg|imgs/tcross_interior_tablero.jpg|imgs/tcross_interior_asientos.jpg|imgs/tcross_rueda.jpg">
+      <div class="vehicle-card-img-wrap">
+        <img class="vehicle-card-img" src="imgs/tcross_ext_frente1.jpg" alt="VW T-Cross Highline 1.4 TSI 2021" loading="lazy">
+        <span class="badge badge-real">📸 Fotos Reales</span>
+        <div style="position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,0.55);color:#fff;font-size:10px;font-weight:700;border-radius:20px;padding:3px 9px;">10 fotos</div>
+      </div>
+      <div class="vehicle-card-body">
+        <div class="vehicle-card-title">VW T-Cross Highline 1.4 TSI</div>
+        <div class="vehicle-card-meta">
+          <span class="meta-tag">📅 2021</span>
+          <span class="meta-tag">🔧 1.4 TSI</span>
+          <span class="meta-tag">⚙️ DSG · FWD</span>
+          <span class="meta-tag">🎨 Blanco</span>
+        </div>
+        <div class="vehicle-card-price-wrap">
+          <div class="vehicle-card-price">Consultar precio</div>
+          <div class="vehicle-card-location">📍 Resistencia</div>
+        </div>
+      </div>
+    </a>
+
+    <!-- 2. Jeep Renegade Longitude 2020 -->
+    <a href="#" class="vehicle-card" data-gallery="imgs/renegade_ext_frente.jpg|imgs/renegade_ext_trasero.jpg|imgs/renegade_ext_lateral.jpg">
+      <div class="vehicle-card-img-wrap">
+        <img class="vehicle-card-img" src="imgs/renegade_ext_frente.jpg" alt="Jeep Renegade Longitude 2020" loading="lazy">
+        <span class="badge badge-real">📸 Fotos Reales</span>
+        <div style="position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,0.55);color:#fff;font-size:10px;font-weight:700;border-radius:20px;padding:3px 9px;">3 fotos</div>
+      </div>
+      <div class="vehicle-card-body">
+        <div class="vehicle-card-title">Jeep Renegade Longitude 1.8</div>
+        <div class="vehicle-card-meta">
+          <span class="meta-tag">📅 2020</span>
+          <span class="meta-tag">🔧 1.8L Nafta</span>
+          <span class="meta-tag">⚙️ AT 9 vel.</span>
+          <span class="meta-tag">🎨 Blanco</span>
+        </div>
+        <div class="vehicle-card-price-wrap">
+          <div class="vehicle-card-price">Consultar precio</div>
+          <div class="vehicle-card-location">📍 Resistencia</div>
+        </div>
+      </div>
+    </a>
+
+    <!-- 3. Ford Ranger XLT 3.2 TDCi 4x4 AT 2019 -->
+    <a href="#" class="vehicle-card" data-gallery="imgs/ranger_negro_ext_frente.jpg|imgs/ranger_negro_ext_trasero3.jpg|imgs/ranger_negro_ext_trasero1.jpg|imgs/ranger_negro_ext_lateral.jpg|imgs/ranger_negro_interior_consola.jpg|imgs/ranger_negro_interior_asientos.jpg|imgs/ranger_negro_motor.jpg">
+      <div class="vehicle-card-img-wrap">
+        <img class="vehicle-card-img" src="imgs/ranger_negro_ext_frente.jpg" alt="Ford Ranger XLT 3.2 TDCi 4x4 AT 2019" loading="lazy">
+        <span class="badge badge-real">📸 Fotos Reales</span>
+        <div style="position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,0.55);color:#fff;font-size:10px;font-weight:700;border-radius:20px;padding:3px 9px;">7 fotos</div>
+      </div>
+      <div class="vehicle-card-body">
+        <div class="vehicle-card-title">Ford Ranger XLT 3.2 TDCi 4x4 AT</div>
+        <div class="vehicle-card-meta">
+          <span class="meta-tag">📅 2019</span>
+          <span class="meta-tag">🔧 3.2L TDCi Diesel</span>
+          <span class="meta-tag">⚙️ AT · 4x4</span>
+          <span class="meta-tag">🎨 Negro</span>
+        </div>
+        <div class="vehicle-card-price-wrap">
+          <div class="vehicle-card-price">Consultar precio</div>
+          <div class="vehicle-card-location">📍 Resistencia</div>
+        </div>
+      </div>
+    </a>
+
+    <!-- 4. Ford Focus SE 2.0 5 Ptas 2017 -->
+    <a href="#" class="vehicle-card" data-gallery="imgs/focus_ext_frente1.jpg|imgs/focus_ext_frente2.jpg|imgs/focus_ext_lateral.jpg|imgs/focus_ext_trasero.jpg|imgs/focus_km.jpg">
+      <div class="vehicle-card-img-wrap">
+        <img class="vehicle-card-img" src="imgs/focus_ext_frente1.jpg" alt="Ford Focus SE 2.0 5 Ptas 2017" loading="lazy">
+        <span class="badge badge-real">📸 Fotos Reales</span>
+        <div style="position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,0.55);color:#fff;font-size:10px;font-weight:700;border-radius:20px;padding:3px 9px;">5 fotos</div>
+      </div>
+      <div class="vehicle-card-body">
+        <div class="vehicle-card-title">Ford Focus SE 2.0L MT 5 Ptas</div>
+        <div class="vehicle-card-meta">
+          <span class="meta-tag">📅 2017</span>
+          <span class="meta-tag">🛣 79.836 KM</span>
+          <span class="meta-tag">🔧 2.0L Nafta</span>
+          <span class="meta-tag">🎨 Dorado</span>
+        </div>
+        <div class="vehicle-card-price-wrap">
+          <div class="vehicle-card-price">Consultar precio</div>
+          <div class="vehicle-card-location">📍 Resistencia</div>
+        </div>
+      </div>
+    </a>
+
+    <!-- 5. VW Amarok TDI 2014 -->
+    <a href="#" class="vehicle-card" data-gallery="imgs/amarok_ext_frente.jpg|imgs/amarok_ext_frente2.jpg|imgs/amarok_ext_trasero.jpg|imgs/amarok_ext_lateral.jpg|imgs/amarok_interior_volante.jpg|imgs/amarok_motor.jpg|imgs/amarok_km.jpg">
+      <div class="vehicle-card-img-wrap">
+        <img class="vehicle-card-img" src="imgs/amarok_ext_frente.jpg" alt="VW Amarok TDI 2014" loading="lazy">
+        <span class="badge badge-real">📸 Fotos Reales</span>
+        <div style="position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,0.55);color:#fff;font-size:10px;font-weight:700;border-radius:20px;padding:3px 9px;">7 fotos</div>
+      </div>
+      <div class="vehicle-card-body">
+        <div class="vehicle-card-title">VW Amarok 2.0 TDI 4x4 Trendline</div>
+        <div class="vehicle-card-meta">
+          <span class="meta-tag">📅 2014</span>
+          <span class="meta-tag">🛣 116.163 KM</span>
+          <span class="meta-tag">🔧 2.0L TDI Diesel</span>
+          <span class="meta-tag">🎨 Plata</span>
+        </div>
+        <div class="vehicle-card-price-wrap">
+          <div class="vehicle-card-price">Consultar precio</div>
+          <div class="vehicle-card-location">📍 Resistencia</div>
+        </div>
+      </div>
+    </a>
+
+
+
+  </div>
+  <a href="#" class="btn-show-more">Ver todos los vehículos</a>
+</section>
+
+<!-- BANNER -->
+<section class="banner-taller">
+  <a href="https://api.whatsapp.com/send?phone=5493624216476" target="_blank">
+    <img src="banner-garantia.png" alt="Garantía de motor y caja — MorAuto" loading="lazy">
+  </a>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- DE CLIENTES -->
+<section id="clientes">
+  <div class="section-header">
+    <div class="section-header-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#c00000" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/></svg>
+    </div>
+    <div class="section-header-text">
+      <h2>Vehículos de Clientes</h2>
+      <div class="underline"></div>
+      <p class="sub">Publicaciones de particulares — verificadas por MorAuto</p>
+    </div>
+  </div>
+  <div style="width:100%;text-align:center;padding:40px 20px 24px;">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="1.5" width="48" height="48" style="display:inline-block;margin-bottom:14px;opacity:0.5;"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/><line x1="12" y1="14" x2="12" y2="18"/><line x1="10" y1="16" x2="14" y2="16"/></svg>
+    <p style="color:#888;font-size:15px;font-family:'Montserrat',sans-serif;font-weight:600;margin:0 0 6px;">Próximamente nuevas publicaciones</p>
+    <p style="color:#666;font-size:13px;margin:0;">¿Querés publicar tu vehículo? <a href="https://wa.me/5493624617009" style="color:#c00000;text-decoration:none;font-weight:600;">Contactanos por WhatsApp</a></p>
+  </div>
+</section>
+
+<!-- PRÓXIMOS INGRESOS -->
+<section id="proximosIngresos" class="proximos-section">
+  <div class="section-header">
+    <div class="section-header-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#c00000" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+    </div>
+    <div class="section-header-text">
+      <h2>Próximos Ingresos</h2>
+      <div class="underline"></div>
+      <p class="sub">Consultá disponibilidad — hacé tu reserva ahora</p>
+    </div>
+  </div>
+  <div class="proximos-grid">
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Volkswagen_logo_2019.svg" alt="Volkswagen" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Amarok Highline V6 3.0L 258 CV</div>
+        <div class="price">$48.500.000</div>
+        <div class="year-km">2023</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20AMAROK%20HIGHLINE%20V6" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Volkswagen_logo_2019.svg" alt="Volkswagen" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">T-Cross Trendline 1.6 MSI 110CV</div>
+        <div class="price">$25.400.000</div>
+        <div class="year-km">2020</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20T-CROSS" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Volkswagen_logo_2019.svg" alt="Volkswagen" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Nivus Outfit 200 AT</div>
+        <div class="price">$38.900.000</div>
+        <div class="year-km">2025</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20NIVUS" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Toyota_carlogo.svg" alt="Toyota" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">RAV4 4X4 VX</div>
+        <div class="price">$42.000.000</div>
+        <div class="year-km">2018</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20RAV4%204X4" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Toyota_carlogo.svg" alt="Toyota" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">RAV4 4X2 VX</div>
+        <div class="price">$40.000.000</div>
+        <div class="year-km">2018</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20RAV4%204X2" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Toyota_carlogo.svg" alt="Toyota" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Corolla Cross</div>
+        <div class="price">$38.900.000</div>
+        <div class="year-km">2023</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20COROLLA%20CROSS" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Renault_2021_Text.svg" alt="Renault" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Duster PH2 Dynamique 1.6</div>
+        <div class="price">$19.100.000</div>
+        <div class="year-km">2018</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20DUSTER%20PH2" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Renault_2021_Text.svg" alt="Renault" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Duster Dakar 2.0 4X4 MT</div>
+        <div class="price">$21.400.000</div>
+        <div class="year-km">2018</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20DUSTER%20DAKAR" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/5/53/Nissan_2020_logo.svg" alt="Nissan" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Kicks 1.6 Exclusive CVT</div>
+        <div class="price">$25.700.000</div>
+        <div class="year-km">2018</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20KICKS" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Jeep_Logo.svg" alt="Jeep" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Renegade Sport 1.8L AT6 FWD</div>
+        <div class="price">$35.000.000</div>
+        <div class="year-km">2025</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20RENEGADE%20SPORT" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Jeep_Logo.svg" alt="Jeep" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Renegade Longitude 1.8 AT6</div>
+        <div class="price">$25.900.000</div>
+        <div class="year-km">2020</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20RENEGADE%20LONGITUDE" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Jeep_Logo.svg" alt="Jeep" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Compass Sport 2.4 AT6</div>
+        <div class="price">$31.800.000</div>
+        <div class="year-km">2021</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20COMPASS%202.4" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Jeep_Logo.svg" alt="Jeep" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Compass Sport 1.3L AT6</div>
+        <div class="price">$37.200.000</div>
+        <div class="year-km">2021</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20COMPASS%201.3" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Honda_Logo.svg" alt="Honda" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">HR-V EXL CVT Sedan 5 Ptas</div>
+        <div class="price">$30.500.000</div>
+        <div class="year-km">2020</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20HRV" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+    <div class="proximo-card">
+      <div class="logo-display-area">
+        <img class="brand-logo-xl" src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Renault_2021_Text.svg" alt="Renault" loading="lazy">
+        <span class="proximo-badge">Próximo</span>
+      </div>
+      <div class="proximo-card-body">
+        <div class="model-name">Sandero Stepway Privilege</div>
+        <div class="price">$16.650.000</div>
+        <div class="year-km">2017</div>
+        <a href="https://wa.me/5493624617009?text=Hola!%20me%20interesa%20SANDERO%20STEPWAY" class="btn-interesa" target="_blank">ME INTERESA</a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="precios-note">Precios válidos hasta el 30/11/2025 · Sujetos a modificación sin previo aviso · No incluyen gastos de transferencia</p>
+</section>
+
+<!-- MAP -->
+<section class="map-info-section">
+  <div class="map-container">
+    <iframe src="https://maps.google.com/maps?q=-27.4473868,-59.0047149&z=16&output=embed" loading="lazy" title="Ubicación MorAuto"></iframe>
+  </div>
+  <div class="info-panel">
+    <div class="info-locations">
+      <h3>📍 Nuestra ubicación</h3>
+      <div class="location-item">
+        <div class="address">MorAuto — Usados Seleccionados</div>
+        <div class="city">Resistencia, Chaco</div>
+      </div>
+      <div class="location-item" style="margin-top:14px;">
+        <a href="https://www.google.com/maps/place/MorAuto/@-27.4474849,-59.0048274,3a,75y,26.33h,82.46t/data=!3m7!1e1!3m5!1sYfB_aBoXtFfbqKUAY6eZgQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D7.54369859708828%26panoid%3DYfB_aBoXtFfbqKUAY6eZgQ%26yaw%3D26.32775382051967!7i16384!8i8192!4m7!3m6!1s0x94450c7c69defddf:0xb947c9be8e3bddc2!8m2!3d-27.4473868!4d-59.0047149!10e5!16s%2Fg%2F11c7ss4xbq?entry=ttu&g_ep=EgoyMDI2MDQwNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" style="color:var(--primary);font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:5px;">
+          🗺 Ver en Google Maps
+        </a>
+      </div>
+    </div>
+    <div class="info-hours">
+      <h3>🕐 Horarios de atención</h3>
+      <p>Lunes a viernes: <strong>8:30 a 12:30 hs y 17:00 a 20:00 hs</strong></p>
+      <p>Sábados: <strong>con cita previa</strong></p>
+      <p style="margin-top:12px; font-size:12.5px; opacity:0.7;">WhatsApp: <strong>3624-617009</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-col">
+    <h5>Contacto directo</h5>
+    <div class="social-links">
+      <a href="https://wa.me/5493624617009" target="_blank" title="WhatsApp" style="background:#25D366;width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;opacity:0.85;transition:opacity 0.2s;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-col">
+    <div class="footer-logo" style="display:flex;flex-direction:column;align-items:center;gap:4px;">
+      <img src="logo-morauto.png" alt="MorAuto" style="height:52px;width:auto;object-fit:contain;filter:drop-shadow(0 1px 4px rgba(0,0,0,0.5));"  loading="lazy">
+      <span class="sub">USADOS SELECCIONADOS</span>
+    </div>
+  </div>
+  <div class="footer-col">
+    <h5>Seguinos en redes</h5>
+    <div class="social-links">
+      <a href="https://www.facebook.com/morautoresistencia" target="_blank" title="Facebook" style="background:#1877f2;width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;opacity:0.85;transition:opacity 0.2s;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/morautousados/" target="_blank" title="Instagram" style="background:linear-gradient(135deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;opacity:0.85;transition:opacity 0.2s;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-copy">© 2025 MorAuto — Usados Seleccionados · Resistencia, Chaco</div>
+</footer>
+
+<!-- WHATSAPP FAB -->
+<a href="https://wa.me/5493624617009" class="whatsapp-fab" target="_blank" aria-label="WhatsApp MorAuto">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('active');
+}
+
+const CAR_SVG = `<svg viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="25" width="90" height="25" rx="4" fill="white" opacity="0.15"/><path d="M15 25 L25 10 L70 10 L82 25" stroke="white" stroke-width="3" fill="none" opacity="0.2" stroke-linejoin="round"/><circle cx="25" cy="50" r="8" fill="white" opacity="0.18"/><circle cx="72" cy="50" r="8" fill="white" opacity="0.18"/></svg>`;
+
+function imgFallback(img) {
+  const wrap = img.closest('.vehicle-card-img-wrap, .proximo-card-img-wrap');
+  img.style.display = 'none';
+  if (wrap) {
+    const ph = document.createElement('div');
+    ph.className = 'img-placeholder';
+    ph.innerHTML = CAR_SVG;
+    wrap.appendChild(ph);
+  }
+}
+
+/* ── MODAL: DATOS DE VEHÍCULOS ── */
+const SPECS = {
+  'citroën c4 cactus vti 115 feel pack': [
+    {l:'Motor',v:'1.2L VTI 115cv Nafta'},{l:'Caja',v:'Manual 5 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'Crossover 5 ptas.'},
+    {l:'Pantalla',v:'Táctil 7"'},{l:'A/C',v:'Sí'},
+  ],
+  'ford ranger limited 2.0 bi turbo 4x4 at': [
+    {l:'Motor',v:'2.0L Bi Turbo Diesel 213cv'},{l:'Caja',v:'Automática 10 vel.'},
+    {l:'Tracción',v:'4x4 permanente'},{l:'Cabina',v:'Doble cabina'},
+    {l:'Tapizado',v:'Cuero'},{l:'Equipamiento',v:'Full'},
+  ],
+  'ford focus se 2.0 mt 5 ptas': [
+    {l:'Motor',v:'2.0L GDI 160cv Nafta'},{l:'Caja',v:'Manual 6 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Puertas',v:'5'},
+    {l:'A/C',v:'Sí'},{l:'Dirección',v:'Asistida eléctrica'},
+  ],
+  'ford focus titanium 2.0l at 5 ptas': [
+    {l:'Motor',v:'2.0L EcoBoost Nafta'},{l:'Caja',v:'Automática 6 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Tapizado',v:'Cuero/Tela'},
+    {l:'A/C',v:'Bi-zona'},{l:'Equipamiento',v:'Full'},
+  ],
+  'hyundai tucson 2wd 2.0l at': [
+    {l:'Motor',v:'2.0L GDI 149cv Nafta'},{l:'Caja',v:'Automática 6 vel.'},
+    {l:'Tracción',v:'2WD FWD'},{l:'Carrocería',v:'SUV 5 ptas.'},
+    {l:'Tapizado',v:'Cuero'},{l:'Techo',v:'Panorámico solar'},
+  ],
+  'toyota corolla seg 1.8l': [
+    {l:'Motor',v:'1.8L VVT-i 140cv Nafta'},{l:'Caja',v:'Automática CVT'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'Sedán 4 ptas.'},
+    {l:'Tapizado',v:'Cuero'},{l:'A/C',v:'Bi-zona'},
+  ],
+  'ford bronco wildtrack 2023': [
+    {l:'Motor',v:'2.3L EcoBoost 300cv Nafta'},{l:'Caja',v:'Automática 7 vel.'},
+    {l:'Tracción',v:'4x4 con reductora'},{l:'Carrocería',v:'SUV Offroad 4 ptas.'},
+    {l:'Modos offroad',v:'GOAT Modes'},{l:'Equipamiento',v:'Full'},
+  ],
+  'ford ranger limited 2.0l at 4x4': [
+    {l:'Motor',v:'2.0L Bi Turbo Diesel 213cv'},{l:'Caja',v:'Automática 10 vel.'},
+    {l:'Tracción',v:'4x4'},{l:'Cabina',v:'Doble cabina'},
+    {l:'Tapizado',v:'Cuero'},{l:'Equipamiento',v:'Full'},
+  ],
+  'lancha campanili 200': [
+    {l:'Motor',v:'Suzuki fuera de borda'},{l:'Eslora',v:'6 metros aprox.'},
+    {l:'Tipo',v:'Recreativa / deportiva'},{l:'Material',v:'Fibra de vidrio'},
+    {l:'Capacidad',v:'6 personas'},{l:'Trailer',v:'Consultar'},
+  ],
+  'lancha north carolina 17 flat': [
+    {l:'Motor',v:'Honda fuera de borda'},{l:'Eslora',v:'17 pies (5.2 m)'},
+    {l:'Tipo',v:'Flat / Pesca'},{l:'Material',v:'Aluminio'},
+    {l:'Capacidad',v:'4 personas'},{l:'Trailer',v:'Incluido'},
+  ],
+  'citroën c4 lounge hdi': [
+    {l:'Motor',v:'1.6L HDI 115cv Diesel'},{l:'Caja',v:'Manual 6 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'Sedán 4 ptas.'},
+    {l:'A/C',v:'Sí'},{l:'Dirección',v:'Asistida eléctrica'},
+  ],
+  'volkswagen the beetle 1.4 dsg': [
+    {l:'Motor',v:'1.4L TSI 150cv Nafta'},{l:'Caja',v:'DSG 7 vel. Automática'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'Coupé 3 ptas.'},
+    {l:'Tapizado',v:'Tela/Cuero'},{l:'Equipamiento',v:'Full'},
+  ],
+  'volkswagen up! 1.0l': [
+    {l:'Motor',v:'1.0L MPI 75cv Nafta'},{l:'Caja',v:'Manual 5 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'Hatchback 5 ptas.'},
+    {l:'A/C',v:'Sí'},{l:'Airbags',v:'x4'},
+  ],
+  'geely emgrand x7 sport-gt 2.4l at': [
+    {l:'Motor',v:'2.4L 148cv Nafta'},{l:'Caja',v:'Automática 6 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'SUV 5 ptas.'},
+    {l:'Tapizado',v:'Cuero'},{l:'Techo',v:'Panorámico'},
+  ],
+  'ford ecosport s 1.5l': [
+    {l:'Motor',v:'1.5L Dragon 123cv Nafta'},{l:'Caja',v:'Manual 5 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'SUV 5 ptas.'},
+    {l:'A/C',v:'Sí'},{l:'Airbags',v:'x4'},
+  ],
+  'ford mondeo titanium 2.0l': [
+    {l:'Motor',v:'2.0L EcoBoost 203cv Nafta'},{l:'Caja',v:'Automática 6 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'Sedán 4 ptas.'},
+    {l:'Tapizado',v:'Cuero'},{l:'Equipamiento',v:'Full'},
+  ],
+  'ford ranger xl 2.0l': [
+    {l:'Motor',v:'2.0L TDCi Diesel'},{l:'Caja',v:'Manual 6 vel.'},
+    {l:'Tracción',v:'4x4'},{l:'Cabina',v:'Doble cabina'},
+    {l:'Condición',v:'Buen estado'},{l:'Uso',v:'Trabajo / campo'},
+  ],
+  'ford ranger xlt 2.0 bi turbo': [
+    {l:'Motor',v:'2.0L EcoBlue Bi Turbo Diesel'},{l:'Caja',v:'Automática 10 vel.'},
+    {l:'Tracción',v:'4x4 permanente'},{l:'Cabina',v:'Doble cabina'},
+    {l:'Pantalla',v:'12" SYNC 4'},{l:'Color',v:'Gris Plata (Iconic Silver)'},
+  ],
+  'vw t-cross highline': [
+    {l:'Motor',v:'1.4L TSI 150 HP'},{l:'Caja',v:'DSG 7 vel. automática'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'SUV compacto'},
+    {l:'Cockpit',v:'Virtual Cockpit digital'},{l:'Color',v:'Blanco Cristal'},
+  ],
+  'jeep renegade longitude': [
+    {l:'Motor',v:'1.8L Flex 139 HP'},{l:'Caja',v:'Automática 9 vel.'},
+    {l:'Tracción',v:'FWD'},{l:'Carrocería',v:'SUV compacto'},
+    {l:'Trim',v:'Longitude'},{l:'Color',v:'Blanco'},
+  ],
+  'ford ranger xlt 3.2 tdci': [
+    {l:'Motor',v:'3.2L TDCi Diesel 200 HP'},{l:'Caja',v:'Automática 6 vel.'},
+    {l:'Tracción',v:'4x4'},{l:'Cabina',v:'Doble cabina'},
+    {l:'Pantalla',v:'8" SYNC'},{l:'Color',v:'Negro'},
+  ],
+  'ford focus se 2.0l': [
+    {l:'Motor',v:'2.0L Duratec 160 HP'},{l:'Caja',v:'Manual 6 vel.'},
+    {l:'Carrocería',v:'Hatchback 5 ptas.'},{l:'Kilometraje',v:'79.836 KM'},
+    {l:'Trim',v:'SE'},{l:'Color',v:'Dorado Champagne'},
+  ],
+  'vw amarok 2.0 tdi': [
+    {l:'Motor',v:'2.0L TDI Diesel 140 HP'},{l:'Caja',v:'Manual 6 vel.'},
+    {l:'Tracción',v:'4x4'},{l:'Cabina',v:'Doble cabina'},
+    {l:'Kilometraje',v:'116.163 KM'},{l:'Color',v:'Plata'},
+  ],
+};
+
+function findSpecs(title) {
+  const key = title.toLowerCase().trim();
+  for (const sk in SPECS) {
+    const n = Math.min(sk.length, 20);
+    if (key.startsWith(sk.slice(0, n)) || sk.startsWith(key.slice(0, n))) return SPECS[sk];
+  }
+  return [];
+}
+
+function openVehicle(card) {
+  const modal    = document.getElementById('vehicleModal');
+  const mImg     = document.getElementById('modalImg');
+  const mImgPh   = document.getElementById('modalImgPh');
+  const mGallery = document.getElementById('modalGallery');
+  const imgEl    = card.querySelector('.vehicle-card-img');
+
+  // Gallery support
+  const galleryAttr = card.getAttribute('data-gallery');
+  mGallery.innerHTML = '';
+  if (galleryAttr) {
+    const srcs = galleryAttr.split('|').filter(Boolean);
+    srcs.forEach(function(src, i) {
+      const thumb = document.createElement('img');
+      thumb.src = src;
+      if (i === 0) thumb.classList.add('gal-active');
+      thumb.addEventListener('click', function(e) {
+        e.stopPropagation();
+        mImg.src = src;
+        mImg.style.display = 'block';
+        mImgPh.style.display = 'none';
+        mGallery.querySelectorAll('img').forEach(function(t){ t.classList.remove('gal-active'); });
+        thumb.classList.add('gal-active');
+      });
+      mGallery.appendChild(thumb);
+    });
+    mGallery.style.display = 'flex';
+  } else {
+    mGallery.style.display = 'none';
+  }
+
+  if (imgEl && imgEl.style.display !== 'none') {
+    mImg.src = imgEl.src;
+    mImg.alt = imgEl.alt || '';
+    mImg.style.display = 'block';
+    mImgPh.style.display = 'none';
+    mImg.onerror = function() { this.style.display='none'; mImgPh.style.display='flex'; };
+  } else {
+    mImg.style.display = 'none';
+    mImgPh.style.display = 'flex';
+  }
+
+  const title = card.querySelector('.vehicle-card-title')?.textContent?.trim() || '';
+  document.getElementById('modalTitle').textContent = title;
+
+  const badge = card.querySelector('.badge')?.textContent?.trim() || '';
+  const badgeEl = document.getElementById('modalBadge');
+  badgeEl.textContent = badge;
+  badgeEl.style.display = badge ? '' : 'none';
+
+  const metas = Array.from(card.querySelectorAll('.meta-tag')).map(m => m.textContent.trim());
+  document.getElementById('modalMeta').innerHTML = metas.map(m => `<span>${m}</span>`).join('');
+
+  document.getElementById('modalPrice').textContent = card.querySelector('.vehicle-card-price')?.textContent?.trim() || '';
+
+  const oldEl  = card.querySelector('.old-price-row');
+  const oldDiv = document.getElementById('modalOldPrice');
+  if (oldEl) {
+    oldDiv.textContent = oldEl.childNodes[0]?.textContent?.trim() || '';
+    oldDiv.style.display = '';
+  } else {
+    oldDiv.style.display = 'none';
+  }
+
+  document.getElementById('modalLocation').textContent = card.querySelector('.vehicle-card-location')?.textContent?.trim() || '';
+
+  const specs    = findSpecs(title);
+  const specsDiv = document.getElementById('modalSpecs');
+  if (specs.length) {
+    specsDiv.innerHTML = specs.map(s =>
+      `<div class="v-spec"><span class="v-spec-label">${s.l}</span><span class="v-spec-value">${s.v}</span></div>`
+    ).join('');
+    specsDiv.style.display = 'grid';
+  } else {
+    specsDiv.style.display = 'none';
+  }
+
+  const waMsg = encodeURIComponent(`Hola! Me interesa el vehículo: ${title}. ¿Me podés dar más información?`);
+  document.getElementById('modalWA').href = `https://wa.me/5493624617009?text=${waMsg}`;
+
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('vehicleModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closeModal();
+});
+
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('.vehicle-card').forEach(function(card) {
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', function(e) {
+      e.preventDefault();
+      openVehicle(this);
+    });
+  });
+});
+</script>
+
+</body>
+</html>
